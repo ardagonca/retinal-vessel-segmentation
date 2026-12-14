@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.bak
+.github/modernize/
+# DRIVE veri seti lisans gereği repoya konmaz; Kaggle'dan indirip data/DRIVE altına koyun
+data/
+# Üretilen çıktılar (python src/run_all.py ile yeniden oluşur); sadece tablolar tutulur
+outputs/*
+!outputs/*.csv

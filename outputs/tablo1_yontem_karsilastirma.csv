@@ -1,0 +1,5 @@
+﻿Yöntem,Dice,Dice_std,Duyarlılık,Duyarlılık_std,Özgüllük,Özgüllük_std,Doğruluk,Doğruluk_std,Kesinlik,Kesinlik_std,Hız (sn/görüntü),Yorum
+S1 Temel hat (Otsu),0.316,0.0656,0.814,0.0471,0.5051,0.1638,0.5417,0.1456,0.1992,0.0503,0.0099,"Global Otsu koyu arka planı (fovea, kenar) damar sanıyor; FP çok yüksek."
+S2 Black-hat,0.7362,0.0476,0.7077,0.0247,0.969,0.0191,0.9365,0.0202,0.7716,0.0863,0.0149,Black-hat aydınlatmayı siliyor; hızlı ve dengeli. İnce kılcalları kaçırıyor.
+S3 Gradyan (Canny),0.6371,0.0833,0.7326,0.0339,0.9135,0.0585,0.8913,0.054,0.5724,0.1119,0.0224,"Kenar çifti kapamayla dolduruluyor; damarlar kalın, optik diskte FP."
+S4 Frangi,0.7401,0.0411,0.6885,0.0502,0.9767,0.0114,0.9402,0.0142,0.8081,0.0824,0.2409,En yüksek Dice ve özgüllük; en yavaş. Optik disk kenarında yay biçimli FP.
